@@ -146,7 +146,7 @@
   function closeDetail() { var v = $("#detay video"); if (v) v.pause(); if (dlg.open) dlg.close(); }
   $("#detayKapat").addEventListener("click", closeDetail);
   dlg.addEventListener("click", function (e) { if (e.target === dlg) closeDetail(); });
-  dlg.addEventListener("close", function () { var v = $("#detay video"); if (v) v.pause(); if (/^#d-/.test(location.hash)) { try { history.replaceState(null, "", lastRoute ? "#" + lastRoute : location.pathname); } catch (e) {} } });
+  dlg.addEventListener("close", function () { var v = $("#detay video"); if (v) v.pause(); if (/^#d-/.test(location.hash)) { try { history.replaceState(null, "", location.pathname); } catch (e) {} } });
 
   /* ---------- Şimdi yayında (döngü) ---------- */
   (function () {
@@ -508,12 +508,19 @@
   mBtn.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
 
-  /* ---------- Yönlendirme ---------- */
+  /* ---------- Yönlendirme ----------
+   * Her bölümün kendi adresi var (/duyurular/, /galeri/ ...). Site içi geçişler sayfa yenilemeden
+   * history.pushState ile yapılır. Eski #duyurular biçimindeki bağlantılar da çalışır.
+   * Duyuru ayrıntısı adresin sonuna #d-kimlik olarak eklenir. */
   var VIEWS = ["", "duyurular", "ilanlar", "kiralik", "evrak", "galeri", "videolar", "mahallemiz", "hizmetler"];
+  function yoldanBolum(path) { var m = /^\/([a-z]+)\/?$/.exec(path || "/"); return m && VIEWS.indexOf(m[1]) > 0 ? m[1] : ""; }
+  function bolumYolu(h) { return h ? "/" + h + "/" : "/"; }
   function route() {
-    var h = (location.hash || "").replace(/^#\/?/, ""), detail = null;
-    if (/^d-/.test(h)) { detail = h.slice(2); h = lastRoute !== null ? lastRoute : "duyurular"; }
-    if (VIEWS.indexOf(h) < 0) h = "";
+    var hs = (location.hash || "").replace(/^#\/?/, ""), detail = null;
+    var h = yoldanBolum(location.pathname);
+    if (hs && VIEWS.indexOf(hs) > 0) { // eski #bolum bağlantısı: gerçek adrese çevir
+      h = hs; try { history.replaceState(null, "", bolumYolu(h)); } catch (e) {}
+    } else if (/^d-/.test(hs)) { detail = hs.slice(2); }
     var changed = h !== lastRoute || !document.body.dataset.ready;
     var vw = h === "kiralik" ? "ilanlar" : h;
     if (vw === "ilanlar") setIlanTip(h === "kiralik" ? "kiralik" : "satilik");
@@ -526,6 +533,30 @@
     if (detail) openDetail(detail);
     else { closeDetail(); if (changed) { window.scrollTo(0, 0); if (h) $("#icerik").focus({ preventScroll: true }); } }
   }
+  // Site içi bağlantıları yakala (sayfa yenilenmeden geç)
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest("a[href]"); if (!a || a.target === "_blank" || a.hasAttribute("download") || a.hasAttribute("data-cerez-ac")) return;
+    var href = a.getAttribute("href");
+    if (href === "#") { e.preventDefault(); return; }
+    if (href.charAt(0) === "#") {
+      var ad = href.slice(1);
+      e.preventDefault();
+      if (/^d-/.test(ad) || VIEWS.indexOf(ad) > 0) {
+        var hedef = VIEWS.indexOf(ad) > 0 ? bolumYolu(ad) : location.pathname + href;
+        history.pushState(null, "", hedef); route();
+      } else { var el = document.getElementById(ad); if (el) { el.scrollIntoView(); if (el.focus) el.focus({ preventScroll: true }); } }
+      return;
+    }
+    var u; try { u = new URL(a.href); } catch (x) { return; }
+    if (u.origin !== location.origin) return;
+    var b = yoldanBolum(u.pathname);
+    if (u.pathname === "/" || u.pathname === "/index.html" || b) {
+      e.preventDefault();
+      history.pushState(null, "", bolumYolu(b) + (u.hash || "")); route();
+    }
+  });
+  window.addEventListener("popstate", route);
   window.addEventListener("hashchange", route);
   route();
 })();

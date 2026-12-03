@@ -46,7 +46,7 @@ window.SITE_DATA = {
       baslik: "2. Cennet Elması Festivali'nin ilk gününden kareler",
       metin: "Kavaklıderemiz 2. Cennet Elması Festivali'nin ilk gününde Halil Yıldız ve Asil Deniz Yıldız sahne aldı. Emeği geçen herkese teşekkür ederiz. Festivalden fotoğrafları yeni resim galerimizde bulabilirsiniz.",
       foto: "assets/galeri/cennet-elmasi-2026-2-k.jpg", fotoAlt: "Festival sahnesinde toplu fotoğraf",
-      link: "#galeri", linkYazi: "Fotoğraflara bak →",
+      link: "/galeri/", linkYazi: "Fotoğraflara bak →",
       tarih: "2026-11-08", olay: "Resim galerisinde 4 fotoğraf", kaynak: "Mahalle Muhtarlığı" },
 
     { id: "trafik-bilgilendirme-toplantisi", tur: "onemli", kat: "Muhtarlık",

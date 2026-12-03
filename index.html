@@ -2,6 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<base href="/">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kavaklıdere Mahallesi – Alaşehir, Manisa</title>
 <meta name="description" content="Kavaklıdere Mahallesi (Alaşehir, Manisa) dijital mahalle portalı: muhtarlık duyuruları, acil anonslar, hava durumu, ilanlar, evrak takibi ve hizmetler.">
@@ -48,7 +49,7 @@
 <div class="acil" id="acil" role="region" aria-label="Acil duyuru" hidden>
   <div class="wrap">
     <b>ACİL</b>
-    <div class="acil-track"><a id="acilLink" class="acil-run" href="#duyurular"></a></div>
+    <div class="acil-track"><a id="acilLink" class="acil-run" href="/duyurular/"></a></div>
     <button type="button" id="acilKapat" aria-label="Acil duyuruyu gizle">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
@@ -57,7 +58,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#" aria-label="Kavaklıdere Mahallesi ana sayfa">
+    <a class="brand" href="/" aria-label="Kavaklıdere Mahallesi ana sayfa">
       <!-- Logo: üzüm, cennet elması ve zeytin. Üzerine gelince meyveler canlanır. -->
       <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
         <defs>
@@ -89,15 +90,15 @@
       <span><strong>Kavaklıdere</strong><small>Mahallesi · Alaşehir</small></span>
     </a>
     <nav class="menu" id="menu" aria-label="Ana menü">
-      <a href="#" data-r="">Ana Sayfa</a>
-      <a href="#duyurular" data-r="duyurular">Duyurular</a>
-      <a href="#hizmetler" data-r="hizmetler">Hizmetler</a>
-      <a href="#ilanlar" data-r="ilanlar">Satılık</a>
-      <a href="#kiralik" data-r="kiralik">Kiralık</a>
-      <a href="#evrak" data-r="evrak">Evrak Takibi</a>
-      <a href="#galeri" data-r="galeri">Galeri</a>
-      <a href="#videolar" data-r="videolar">Videolar</a>
-      <a href="#mahallemiz" data-r="mahallemiz">Mahallemiz</a>
+      <a href="/" data-r="">Ana Sayfa</a>
+      <a href="/duyurular/" data-r="duyurular">Duyurular</a>
+      <a href="/hizmetler/" data-r="hizmetler">Hizmetler</a>
+      <a href="/ilanlar/" data-r="ilanlar">Satılık</a>
+      <a href="/kiralik/" data-r="kiralik">Kiralık</a>
+      <a href="/evrak/" data-r="evrak">Evrak Takibi</a>
+      <a href="/galeri/" data-r="galeri">Galeri</a>
+      <a href="/videolar/" data-r="videolar">Videolar</a>
+      <a href="/mahallemiz/" data-r="mahallemiz">Mahallemiz</a>
     </nav>
     <button type="button" class="icon-btn" id="temaBtn" aria-label="Koyu temaya geç">
       <svg class="ico" id="temaIco" viewBox="0 0 24 24" aria-hidden="true"></svg>
@@ -123,10 +124,10 @@
         <p class="sub">Mahallemizin Dijital Buluşma Noktası</p>
         <div class="clock" aria-live="off"><b id="saat">--:--</b><span id="tarih"></span></div>
         <nav class="quick" aria-label="Hızlı erişim">
-          <a class="primary" href="#duyurular"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 10v4h3l6 4V6L7 10H4zm13-1a4 4 0 0 1 0 6"/></svg>Güncel Duyurular</a>
-          <a href="#hizmetler"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Muhtarlık Hizmetleri</a>
-          <a href="#ilanlar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 12l9-9h8v8l-9 9-8-8zM15.5 8.5h.01"/></svg>İlanlar</a>
-          <a href="#mahallemiz"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>Mahallemizi Keşfet</a>
+          <a class="primary" href="/duyurular/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 10v4h3l6 4V6L7 10H4zm13-1a4 4 0 0 1 0 6"/></svg>Güncel Duyurular</a>
+          <a href="/hizmetler/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Muhtarlık Hizmetleri</a>
+          <a href="/ilanlar/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 12l9-9h8v8l-9 9-8-8zM15.5 8.5h.01"/></svg>İlanlar</a>
+          <a href="/mahallemiz/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>Mahallemizi Keşfet</a>
           <a class="cam-link" href="https://www.alasehir.bel.tr/alasehir-i-izliyorum-canli-yayin.html" target="_blank" rel="noopener"><span class="cam-dot" aria-hidden="true"></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7h12v10H3zM15 10.5l6-3.5v10l-6-3.5"/></svg>Alaşehir Canlı Kent Kamerası<span class="sr"> (Alaşehir Belediyesi sitesinde açılır)</span><span class="ext" aria-hidden="true">↗</span></a>
         </nav>
       </div>
@@ -165,7 +166,7 @@
     <section class="section" aria-labelledby="h-haber">
       <div class="sec-head">
         <div><h2 id="h-haber">Haberler ve duyurular</h2><p>En yeni duyurular önce. Sabitlenen duyurular her zaman başta görünür.</p></div>
-        <a class="link" href="#duyurular">Tüm duyurular ve arşiv →</a>
+        <a class="link" href="/duyurular/">Tüm duyurular ve arşiv →</a>
       </div>
       <div class="news" id="evHaber"></div>
     </section>
@@ -185,9 +186,9 @@
     <section class="section" aria-labelledby="h-hizmet">
       <div class="sec-head"><h2 id="h-hizmet">Muhtarlık hizmetleri</h2></div>
       <div class="services">
-        <a class="card svc" href="#evrak"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg></span><h3>Evrak takibi</h3><p>Muhtarlığa verdiğiniz evrakın durumunu takip numarasıyla sorgulayın.</p></a>
-        <a class="card svc" href="#ilanlar"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 12l9-9h8v8l-9 9-8-8zM15.5 8.5h.01"/></svg></span><h3>Satış ilanları</h3><p>Tarla, bağ, ev, hayvan ve eşya ilanları. İlanınızı WhatsApp'tan gönderin.</p></a>
-        <a class="card svc" href="#hizmetler"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><h3>Önemli telefonlar</h3><p>Acil çağrı, arıza hatları, okul ve sağlık hizmetleri.</p></a>
+        <a class="card svc" href="/evrak/"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg></span><h3>Evrak takibi</h3><p>Muhtarlığa verdiğiniz evrakın durumunu takip numarasıyla sorgulayın.</p></a>
+        <a class="card svc" href="/ilanlar/"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 12l9-9h8v8l-9 9-8-8zM15.5 8.5h.01"/></svg></span><h3>Satış ilanları</h3><p>Tarla, bağ, ev, hayvan ve eşya ilanları. İlanınızı WhatsApp'tan gönderin.</p></a>
+        <a class="card svc" href="/hizmetler/"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><h3>Önemli telefonlar</h3><p>Acil çağrı, arıza hatları, okul ve sağlık hizmetleri.</p></a>
         <a class="card svc" id="svcWa" href="#" target="_blank" rel="noopener"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1L4 20z"/></svg></span><h3>Muhtara yazın</h3><p id="svcWaText">WhatsApp üzerinden doğrudan muhtarımıza ulaşın.</p></a>
         <a class="card svc" href="/fiber.html"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01"/></svg></span><h3>Fiber İnternet Talebi</h3><p>Türk Telekom fiber altyapısı için hanenizin talebini kaydedin, sokak bazında sonuçları görün.</p></a>
         <a class="card svc" id="svcTeknik" href="#" target="_blank" rel="noopener"><span class="ic" style="background:#E3F3EA;color:#1F8F4E"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5.5c-.2 0-.5.1-.7.3-.5.5-.8 1.1-.8 1.8 0 1.6 1.2 3.2 3 4.6 1.4 1 2.7 1.5 3.6 1.5.8 0 1.5-.4 1.9-1l.2-.6c0-.2-.1-.3-.3-.4l-1.6-.8c-.2-.1-.4 0-.5.1l-.6.8c-.1.1-.3.2-.5.1a5.6 5.6 0 0 1-2.6-2.4c-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.4 0-.5l-.7-1.6c-.1-.3-.3-.4-.5-.4z"/></svg></span><h3 id="svcTeknikAd">Teknik destek</h3><p>Site ile ilgili teknik sorular için WhatsApp'tan yazın.</p></a>
@@ -247,8 +248,8 @@
     <a class="wa" id="ilanVer" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5.5c-.2 0-.5.1-.7.3-.5.5-.8 1.1-.8 1.8 0 1.6 1.2 3.2 3 4.6 1.4 1 2.7 1.5 3.6 1.5.8 0 1.5-.4 1.9-1l.2-.6c0-.2-.1-.3-.3-.4l-1.6-.8c-.2-.1-.4 0-.5.1l-.6.8c-.1.1-.3.2-.5.1a5.6 5.6 0 0 1-2.6-2.4c-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.4 0-.5l-.7-1.6c-.1-.3-.3-.4-.5-.4z"/></svg>İlan ver</a>
   </div>
   <div class="seg" role="tablist" aria-label="İlan türü">
-    <a role="tab" href="#ilanlar" id="segSatilik">Satılık</a>
-    <a role="tab" href="#kiralik" id="segKiralik">Kiralık</a>
+    <a role="tab" href="/ilanlar/" id="segSatilik">Satılık</a>
+    <a role="tab" href="/kiralik/" id="segKiralik">Kiralık</a>
   </div>
   <div class="tools">
     <label class="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"/></svg><span class="sr">İlanlarda ara</span><input id="iAra" type="search" placeholder="İlanlarda ara…" autocomplete="off"></label>
@@ -400,7 +401,7 @@
     </div>
     <div>
       <h2>Sayfalar</h2>
-      <ul><li><a href="#duyurular">Duyurular</a></li><li><a href="#ilanlar">Satılık ilanlar</a></li><li><a href="#kiralik">Kiralık ilanlar</a></li><li><a href="#evrak">Evrak takibi</a></li><li><a href="#hizmetler">Hizmetler</a></li><li><a href="#mahallemiz">Mahallemiz</a></li><li><a href="#galeri">Resim galerisi</a></li><li><a href="/fiber.html">Fiber internet talebi</a></li><li><a href="/kurulum.html">Uygulamayı telefona kur</a></li><li><a href="/gizlilik.html">Gizlilik</a></li><li><a href="/cerez-politikasi.html">Çerez Politikası</a></li><li><a href="#" data-cerez-ac>Çerez tercihleri</a></li></ul>
+      <ul><li><a href="/duyurular/">Duyurular</a></li><li><a href="/ilanlar/">Satılık ilanlar</a></li><li><a href="/kiralik/">Kiralık ilanlar</a></li><li><a href="/evrak/">Evrak takibi</a></li><li><a href="/hizmetler/">Hizmetler</a></li><li><a href="/mahallemiz/">Mahallemiz</a></li><li><a href="/galeri/">Resim galerisi</a></li><li><a href="/fiber.html">Fiber internet talebi</a></li><li><a href="/kurulum.html">Uygulamayı telefona kur</a></li><li><a href="/gizlilik.html">Gizlilik</a></li><li><a href="/cerez-politikasi.html">Çerez Politikası</a></li><li><a href="#" data-cerez-ac>Çerez tercihleri</a></li></ul>
     </div>
     <div>
       <h2>Önemli numaralar</h2>
